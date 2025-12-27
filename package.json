@@ -1,0 +1,39 @@
+{
+  "name": "@organizasyon/meeting-nanaman-app-backend",
+  "version": "1.0.0",
+  "description": "backend service for meeting nanaman real-time video/audio call application",
+  "license": "ISC",
+  "author": "Aldrin Degracia",
+  "type": "commonjs",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "rm -rf dist && tsc && cp -r src/data dist/ || true",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "test": "jest"
+  },
+  "devDependencies": {
+    "@types/bcrypt": "^6.0.0",
+    "@types/express": "^5.0.5",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/multer": "^2.0.0",
+    "@types/node": "^20.9.0",
+    "ts-node": "^10.9.1",
+    "typescript": "^5.2.2"
+  },
+  "dependencies": {
+    "@types/ioredis": "^4.28.10",
+    "@types/nodemailer": "^7.0.4",
+    "bcrypt": "^6.0.0",
+    "bullmq": "^5.66.0",
+    "dotenv": "^17.2.3",
+    "express": "^4.18.2",
+    "ioredis": "^5.8.2",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^8.19.3",
+    "multer": "^2.0.2",
+    "nodemailer": "^7.0.11",
+    "axios": "^1.6.0"
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "modules": [
+    {
+      "id": "dashboard",
+      "name": "Dashboard",
+      "icon": "LayoutDashboard",
+      "path": "/dashboard",
+      "children": []
+    },
+    {
+      "id": "inventory",
+      "name": "Inventory",
+      "icon": "Package",
+      "path": "/inventory",
+      "children": [
+        {
+          "id": "products",
+          "name": "Products",
+          "path": "/inventory/products"
+        },
+        {
+          "id": "categories",
+          "name": "Categories", 
+          "path": "/inventory/categories"
+        },
+        {
+          "id": "suppliers",
+          "name": "Suppliers",
+          "path": "/inventory/suppliers"
+        }
+      ]
+    },
+    {
+      "id": "reports",
+      "name": "Reports",
+      "icon": "BarChart3",
+      "path": "/reports",
+      "children": [
+        {
+          "id": "sales",
+          "name": "Sales",
+          "path": "/reports/sales"
+        },
+        {
+          "id": "inventory-reports",
+          "name": "Inventory",
+          "path": "/reports/inventory"
+        },
+        {
+          "id": "financial",
+          "name": "Financial",
+          "path": "/reports/financial"
+        }
+      ]
+    },
+    {
+      "id": "settings",
+      "name": "Settings",
+      "icon": "Settings",
+      "path": "/settings",
+      "children": [
+        {
+          "id": "general",
+          "name": "General",
+          "path": "/settings/general"
+        },
+        {
+          "id": "users",
+          "name": "Users",
+          "icon": "Users",
+          "path": "/settings/users",
+          "children": [
+            {
+              "id": "roles",
+              "name": "Roles",
+              "path": "/settings/users/roles"
+            },
+            {
+              "id": "permissions",
+              "name": "Permissions",
+              "path": "/settings/users/permissions"
+            }
+          ]
+        },
+        {
+          "id": "notifications",
+          "name": "Notifications",
+          "icon": "Bell",
+          "path": "/settings/notifications"
+        }
+      ]
+    }
+  ]
+}
